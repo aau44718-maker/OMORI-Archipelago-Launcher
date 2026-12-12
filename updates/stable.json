@@ -1,7 +1,7 @@
 {
-  "version": "0.4.0",
-  "url": "https://github.com/aau44718-maker/OMORI-Archipelago-Launcher/releases/download/v0.4.0/OMORI_Launcher_v0.4.exe",
+  "version": "0.4.2",
+  "url": "https://github.com/aau44718-maker/OMORI-Archipelago-Launcher/releases/download/v0.4.2/OMORI_Launcher_v0.4.2.exe",
   "status": "stable",
-  "notes": "Live Update Edition: game mode profiles, animated snow, volume control, improved interface and verified update downloads.",
-  "sha256": "29824dc6009fba00004738a96fd8ee2f1f97e7f1ae48288e124f0e69ddd31571"
+  "notes": "One Click Update Edition: startup notification, integrated download, SHA-256 verification, executable replacement and restart. Automatic replacement requires Windows testing.",
+  "sha256": "7ef1539180d59372e1c4a1f2ec78ea4316325420dfdd873392fba7d563019b9e"
 }

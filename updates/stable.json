@@ -1,6 +1,7 @@
 {
   "version": "0.3.0",
-  "url": "https://github.com/aau44718-maker/OMORI-Archipelago-Launcher/releases",
+  "url": "https://github.com/aau44718-maker/OMORI-Archipelago-Launcher/releases/download/0.3/OMORI_Launcher_v0.3.exe",
   "status": "baseline",
-  "notes": "Winter Space Edition. No newer release announced yet."
+  "notes": "Winter Space Edition. First public release.",
+  "sha256": "65e76870c42b3a0fed72bc23d375be846131f78b8d9c254a191fe8a34b229af9"
 }

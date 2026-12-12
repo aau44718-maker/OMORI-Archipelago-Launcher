@@ -1,7 +1,7 @@
 {
-  "version": "0.4.2",
-  "url": "https://github.com/aau44718-maker/OMORI-Archipelago-Launcher/releases/download/v0.4.2/OMORI_Launcher_v0.4.2.exe",
+  "version": "0.4.5",
+  "url": "https://github.com/aau44718-maker/OMORI-Archipelago-Launcher/releases/download/v0.4.5/OMORI_Launcher_v0.4.5.exe",
   "status": "stable",
-  "notes": "One Click Update Edition: startup notification, integrated download, SHA-256 verification, executable replacement and restart. Automatic replacement requires Windows testing.",
-  "sha256": "7ef1539180d59372e1c4a1f2ec78ea4316325420dfdd873392fba7d563019b9e"
+  "notes": "Icon & Interface Fix: Christmas application icon, no command prompt, improved update progress and button states. Automatic installation remains under Windows validation.",
+  "sha256": "86f6dfca366a2489f5d8b5a45f06825316014c2815eff62756b022a9512a69be"
 }

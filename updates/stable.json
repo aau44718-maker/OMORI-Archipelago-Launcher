@@ -1,7 +1,7 @@
 {
-  "version": "0.5.2",
-  "url": "https://github.com/aau44718-maker/OMORI-Archipelago-Launcher/releases/download/v0.5.2/OMORI_Launcher_v0.5.2.exe",
+  "version": "0.6.2",
+  "url": "https://github.com/aau44718-maker/OMORI-Archipelago-Launcher/releases/download/v0.6.2/OMORI_Launcher_v0.6.2.exe",
   "status": "stable",
-  "notes": "Smooth Motion Edition: animated navigation, hover glow, sliding red selection, startup welcome, volume slider, reduced flicker and restored Christmas icon. Windows launcher tested by project owner.",
-  "sha256": "07e7472f031f3e4c768c786f96f2a81f325f833355fd5cedbd19898914eb3eb7"
+  "notes": "CrossWorld transition: multi-game library, controller navigation, four languages, animated interface, OMORI Archipelago v0.2.16 with experimental cheats and DeathLink recovery. Install the bundled mod from the launcher after updating. Windows migration and mission rescue remain under validation.",
+  "sha256": "de381e2102ee75972deb88744c18fcaee5116ec9227b1eafeddd86912296f143"
 }

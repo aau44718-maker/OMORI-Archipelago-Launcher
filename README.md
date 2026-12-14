@@ -1,2 +1,2 @@
 # Crossworld-Launcher
-A custom OMORI launcher with Archipelago integration, mod management and automatic updates.
+a multigame launcher with integrated archipelago, multiplayer and vanilla
